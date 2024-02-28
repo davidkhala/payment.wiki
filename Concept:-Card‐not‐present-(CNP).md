@@ -9,6 +9,10 @@ Benefits
 - Reducing operational costs: Maintaining physical shops comes with a myriad of overhead costs, such as rent, utility bills and staff wages. CNP transactions, which often require fewer resources to manage, can help to reduce these costs.
 - Increasing sales opportunities: powered by e-commerce capabilities, it offers businesses additional sales opportunities, such as online impulse buys(冲动消费), upselling and cross-selling.
 
+Challenges
+- Customer trust issues: customers may have security concerns about providing their card details, which could potentially affect [conversion rates](https://stripe.com/en-hk/resources/more/ecommerce-conversion-rate-optimization).
+- Dispute and chargeback risks: customer cannot verifying verify what they're purchasing.
+- Lost of CP benefits...
 
 # Card-present (CP)
 the cardholder presents their physical [credit or debit card](https://stripe.com/en-hk/resources/more/accept-credit-and-debit-card-payments) to the business at the point of sale.
