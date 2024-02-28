@@ -3,6 +3,13 @@ online payment with credit card info filled-up
 
 Scenario:
 - e-commerce
+
+Benefits
+- Broadening market reach: CNP transactions break down geographic barriers by allowing businesses to cater to customers across the globe. This can greatly expand a business's customer base and potential revenue. Any time and andy location also enhances the overall shopping experience.
+- Reducing operational costs: Maintaining physical shops comes with a myriad of overhead costs, such as rent, utility bills and staff wages. CNP transactions, which often require fewer resources to manage, can help to reduce these costs.
+- Increasing sales opportunities: powered by e-commerce capabilities, it offers businesses additional sales opportunities, such as online impulse buys(冲动消费), upselling and cross-selling.
+
+
 # Card-present (CP)
 the cardholder presents their physical [credit or debit card](https://stripe.com/en-hk/resources/more/accept-credit-and-debit-card-payments) to the business at the point of sale.
 - Most of the time, this takes place in a brick-and-mortar shop, where the customer either swipes, inserts or taps their card at a [card reader](https://stripe.com/en-hk/resources/more/how-do-card-readers-work).
